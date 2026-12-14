@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2317708a%22/><circle cx=%2250%22 cy=%2250%22 r=%2222%22 fill=%22%23f2c14e%22/></svg>">
+<title>Banner of Ashes — Turn-Based Tactics</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14110c; }
+  body { display: grid; place-items: center; }
+  #game { display: block; touch-action: none; box-shadow: 0 0 60px rgba(0,0,0,0.8); }
+  /* Read aloud, never shown: the combat log line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Banner of Ashes: a turn-based tactics game. Click a hero, move on the blue tiles, and strike foes in the red reach."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
